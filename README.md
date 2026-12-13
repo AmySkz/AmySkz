@@ -80,6 +80,7 @@ All articles are written in French 🇫🇷
 | 🎮 **Quand les cheats deviennent des pièges : le nouveau visage des attaques contre les gamers** | Malware, Infostealers, Social Engineering | 7 min | [📄 Read](articles/game.pdf) |
 | 🔬 **GPUBreach : l'attaque Rowhammer cible désormais les cartes graphiques** | Hardware Security, Rowhammer, GDDR6 | 5 min | [📄 Read](articles/gpu.pdf) |
 | 🕵️ **ANOM : quand l'État infiltre le crime** | Encrypted Communications, Surveillance, Cybercrime | 5 min | [📄 Read](articles/anom.pdf) |
+| 🔐 **Zama vs CryptoLab : le match des pionniers du FHE** | Fully Homomorphic Encryption, Data Privacy, Cloud Security | 5 min | [📄 Read](articles/cryptolab.pdf) |
 | 🚗 **Quand le code prend le volant : les vulnérabilités de l'Autopilot Tesla** | Embedded Security, Automotive Security, AI | 5 min | [📄 Read](articles/tesla_autopilot.pdf) |
 | 🏦 **L'attaque de la banque du Bangladesh** | Banking Security, SWIFT, Cybercrime | 3 min | [📄 Read](articles/banque.pdf) |
 
