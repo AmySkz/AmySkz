@@ -76,12 +76,12 @@ All articles are written in French 🇫🇷
 
 | Article | Topics | Reading time | PDF |
 | :--- | :--- | :---: | :---: |
-| 🤖 **Une IA peut-elle prouver qu'elle a oublié vos données ?** | Machine Unlearning, Cryptographic Proofs, AI Privacy | 10 min | [📄 Read](articles/desapprentissage-ia.pdf) |
-| 🎮 **Quand les cheats deviennent des pièges : le nouveau visage des attaques contre les gamers** | Malware, Infostealers, Social Engineering | 7 min | [📄 Read](articles/malwares-gaming.pdf) |
-| 🔬 **GPUBreach : l'attaque Rowhammer cible désormais les cartes graphiques** | Hardware Security, Rowhammer, GDDR6 | 5 min | [📄 Read](articles/gpubreach.pdf) |
+| 🤖 **Une IA peut-elle prouver qu'elle a oublié vos données ?** | Machine Unlearning, Cryptographic Proofs, AI Privacy | 10 min | [📄 Read](articles/ia.pdf) |
+| 🎮 **Quand les cheats deviennent des pièges : le nouveau visage des attaques contre les gamers** | Malware, Infostealers, Social Engineering | 7 min | [📄 Read](articles/game.pdf) |
+| 🔬 **GPUBreach : l'attaque Rowhammer cible désormais les cartes graphiques** | Hardware Security, Rowhammer, GDDR6 | 5 min | [📄 Read](articles/gpu.pdf) |
 | 🕵️ **ANOM : quand l'État infiltre le crime** | Encrypted Communications, Surveillance, Cybercrime | 5 min | [📄 Read](articles/anom.pdf) |
-| 🚗 **Quand le code prend le volant : les vulnérabilités de l'Autopilot Tesla** | Embedded Security, Automotive Security, AI | 5 min | [📄 Read](articles/tesla-autopilot.pdf) |
-| 🏦 **L'attaque de la banque du Bangladesh** | Banking Security, SWIFT, Cybercrime | — | [📖 Magazine](https://drive.google.com/file/d/1yhzdLxiqsEaEoEzQphN4PZnDnvoTojfD/view?usp=sharing) |
+| 🚗 **Quand le code prend le volant : les vulnérabilités de l'Autopilot Tesla** | Embedded Security, Automotive Security, AI | 5 min | [📄 Read](articles/tesla_autopilot.pdf) |
+| 🏦 **L'attaque de la banque du Bangladesh** | Banking Security, SWIFT, Cybercrime | — | [📄 Read](articles/banque.pdf) |
 
 📚 [Discover EntropX magazine](https://www.linkedin.com/company/entropxmag/)
 
