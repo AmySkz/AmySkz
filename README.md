@@ -4,7 +4,7 @@
 
 *"All great ideas and dreams are buried in the graveyard because people never take the time to turn them into reality."*
 
-# Hi, I'm Amira Ibersiene 👋
+# Hi, I'm Amira Ibersiene 
 
 ### Cybersecurity student · Building, investigating, understanding
 
@@ -20,7 +20,7 @@
 
 <a id="about-me"></a>
 
-## 👩‍💻 About me
+##  About me
 
 I'm a cybersecurity student who enjoys understanding how systems work,
 how they can be compromised, and how to investigate what happened.
@@ -42,22 +42,22 @@ from investigating incidents to making sense of technical evidence.
 
 <a id="projects"></a>
 
-## 🧪 Projects I've worked on
+##  Projects I've worked on
 
 | Project | What I explored |
 | :--- | :--- |
-| 🛡️ **SOC lab** | Windows and Sysmon log collection, Elastic dashboards, alerts, and incident investigation using simulated brute-force and C2 activity. |
-| 🔬 **Digital forensics** | Memory analysis with Volatility, Windows artifacts, filesystem timelines, and malicious document investigation. |
-| ⚙️ **Reverse engineering** | Static binary analysis with IDA and Ghidra, network protocol reconstruction and cryptanalysis. |
-| 🍯 **SSH honeypot** | Cowrie deployment, traffic redirection, and collection of authentication attempts. |
-| 🌐 **Network security** | Encrypted tunnels, packet analysis, and traffic filtering in virtual network environments. |
-| 🤖 **AI agents** | Academic project exploring LLM agents, RAG, Docker, and access control. |
+|  **SOC lab** | Windows and Sysmon log collection, Elastic dashboards, alerts, and incident investigation using simulated brute-force and C2 activity. |
+|  **Digital forensics** | Memory analysis with Volatility, Windows artifacts, filesystem timelines, and malicious document investigation. |
+|  **Reverse engineering** | Static binary analysis with IDA and Ghidra, network protocol reconstruction and cryptanalysis. |
+|  **SSH honeypot** | Cowrie deployment, traffic redirection, and collection of authentication attempts. |
+|  **Network security** | Encrypted tunnels, packet analysis, and traffic filtering in virtual network environments. |
+|  **AI agents** | Academic project exploring LLM agents, RAG, Docker, and access control. |
 
 ---
 
 <a id="publications"></a>
 
-## ✍️ Publications & Technical Writing
+##  Publications & Technical Writing
 
 Since May 2025, I've been contributing to **EntropX**, a cybersecurity
 and cryptography magazine created by students of the CRYPTIS Master's
@@ -90,7 +90,7 @@ All articles are written in French 🇫🇷
 
 <a id="toolbox"></a>
 
-## 🧰 My toolbox
+##  My toolbox
 
 **Detection & Forensics**  
 Elastic Stack · Sysmon · Splunk · Volatility · Wireshark · tcpdump
@@ -109,7 +109,7 @@ OpenSSL · PKI · TLS · IPsec · VPN · Firewalls
 
 ---
 
-## 🚩 How I learn
+##  How I learn
 
 > Build a lab. Ask questions. Follow the evidence. Document the findings.
 
@@ -121,7 +121,7 @@ platforms to explore new areas and challenge myself.
 
 ---
 
-## 🌍 Beyond cybersecurity
+##  Beyond cybersecurity
 
 I'm curious about languages, cultures, and the ways people live around the world.
 
@@ -135,7 +135,7 @@ and turning curiosity into personal projects.
 
 <a id="contact"></a>
 
-## 📬 Opportunities
+##  Opportunities
 
 I'm looking for a **4–6 month cybersecurity internship starting
 in March 2027**, preferably with an opportunity to join the team afterward.
@@ -146,7 +146,7 @@ in March 2027**, preferably with an opportunity to join the team afterward.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amira-ibersiene/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/api/v2/badges/public-profile?userPublicId=3594384)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmySkz)
+
 
 ---
 
